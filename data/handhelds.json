@@ -254,7 +254,7 @@
     "pros": [
       "OnionOS Game Switcher switches between your last 10 games with auto-save",
       "Soft, quiet buttons and ergonomic curved vertical shell",
-      "Vibrant, well-calibrated 3.5-inch IPS panel with thin bezels"
+      "Bright, color-accurate 3.5-inch IPS panel with thin bezels"
     ],
     "cons": [
       "Strictly tops out at PS1 (no N64 or Dreamcast)",
@@ -329,7 +329,7 @@
     "pros": [
       "Large 4.96-inch 720p display makes PSP and widescreen GBA look cinematic",
       "Stereo front-firing speakers and customizable RGB stick lighting",
-      "CrossMix-OS unlocks standalone emulators and clean game navigation"
+      "CrossMix-OS adds standalone emulators and clean game navigation"
     ],
     "cons": [
       "Demanding PSP 3D games drop frames",
@@ -822,7 +822,7 @@
     "pros": [
       "The cheapest capable retro machine available (\u20ac22 on sale)",
       "Dual microSD slots allow separating OS from your game library",
-      "Vibrant Reddit community and preconfigured ArkOS system images"
+      "Active Reddit community with preconfigured ArkOS system images"
     ],
     "cons": [
       "Screen lottery: manufacturers switch display panels, requiring matching DTB file",
