@@ -156,6 +156,10 @@ def build():
   Referrer-Policy: no-referrer
   Permissions-Policy: interest-cohort=(), camera=(), microphone=(), geolocation=()
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+
+/assets/*
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
 """
     with open(os.path.join(DIST_DIR, "_headers"), "w", encoding="utf-8") as f:
         f.write(headers_content)
