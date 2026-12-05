@@ -149,6 +149,20 @@ def build():
         shutil.copytree(assets_src, assets_dist)
         print(f"Copied assets to: {assets_dist}")
 
+    headers_content = """/*
+  X-Robots-Tag: noindex, nofollow
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Permissions-Policy: interest-cohort=(), camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'
+"""
+    with open(os.path.join(DIST_DIR, "_headers"), "w", encoding="utf-8") as f:
+        f.write(headers_content)
+
+    with open(os.path.join(DIST_DIR, "robots.txt"), "w", encoding="utf-8") as f:
+        f.write("User-agent: *\nDisallow: /\n")
+
     # 2. Run Post-Build Gates
     run_post_build_validation()
 
